@@ -4,6 +4,8 @@ The RSA Signed canonical headers used by the CHEF Server API can be created usin
 * CryptoDigest.sha1
 * CryptoRSA.createSignature
 
+  **Note:** A much easier way to make Chef Server API request is to use the [Chef Plugin for vRO](https://solutionexchange.vmware.com/store/products/chef-plugin-for-vrealize-orchestrator).  This is shown as an example of the scenarios the Encryption Plugin can assist with.
+
 ### Example Data:
 ```javascript
 var method = "GET";
