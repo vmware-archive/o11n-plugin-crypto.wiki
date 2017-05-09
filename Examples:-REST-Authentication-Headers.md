@@ -1,5 +1,5 @@
 ## CHEF Server API Authentication
-The RSA Signed canonical headers used by the CHEF Server API can be created using plugin methods:
+The [RSA Signed canonical headers](https://docs.chef.io/auth.html) used by the [CHEF Server API](https://docs.chef.io/api_chef_server.html) can be created using plugin methods:
 * CryptoEncoding.base64Encode
 * CryptoDigest.sha1
 * CryptoRSA.createSignature
@@ -73,7 +73,7 @@ for (var i=0;i<splitSignedCanonical.length; i++){
 ```
 
 ## Amazon S3 REST Authentication
-The signature for Authentication Header ([described here](http://docs.aws.amazon.com/AmazonS3/latest/dev/RESTAuthentication.html)) can be built using plugin methods:
+The signature for [Authentication Header](http://docs.aws.amazon.com/AmazonS3/latest/dev/RESTAuthentication.html#ConstructingTheAuthenticationHeader) can be built using plugin methods:
 * CryptoEncoding.base64Encode
 * CryptDigest.hmacSha1
 
