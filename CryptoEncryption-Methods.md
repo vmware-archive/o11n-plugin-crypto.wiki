@@ -27,7 +27,11 @@ AES Encryption.  Returns encrypted data Base64 encoded.
 
 ## CryptoEncryption.generateRandomBytes
 Returns a number of random bytes Base64 encoded.
+
 Useful for creating initialization vectors or random keys.
+
+A new self-seeding, non-blocking, Java SecureRandom number generator is created per method call.
+
 #### Signature
 `CryptoEncryption.generateRandomBytes(Number numberOfBytes)`
 #### Parameters
@@ -38,6 +42,8 @@ Useful for creating initialization vectors or random keys.
 
 ## CryptoEncryption.generateRandomIv
 Returns 16 random bytes Base64 encoded suitable for an AES initialization vector.
+
+A new self-seeding, non-blocking, Java SecureRandom number generator is created per method call.
 #### Signature
 `CryptoEncryption.generateRandomIv()`
 #### Parameters
