@@ -1,7 +1,7 @@
 ## CHEF Server API Authentication
 The [RSA Signed canonical headers](https://docs.chef.io/auth.html) used by the [CHEF Server API](https://docs.chef.io/api_chef_server.html) can be created using plugin methods:
 * [CryptoEncoding.base64Encode](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoEncoding-Methods#cryptoencodingbase64encode)
-* CryptoDigest.sha1
+* [CryptoDigest.sha1](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoDigest-Methods#cryptodigestsha1)
 * CryptoRSA.createSignature
 
   **Note:** A much easier way to make Chef Server API request is to use the [Chef Plugin for vRO](https://solutionexchange.vmware.com/store/products/chef-plugin-for-vrealize-orchestrator).  This is shown as an example of the scenarios the Encryption Plugin can assist with.
@@ -75,7 +75,7 @@ for (var i=0;i<splitSignedCanonical.length; i++){
 ## Amazon S3 REST Authentication
 The signature for [Authentication Header](http://docs.aws.amazon.com/AmazonS3/latest/dev/RESTAuthentication.html#ConstructingTheAuthenticationHeader) can be built using plugin methods:
 * [CryptoEncoding.base64Encode](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoEncoding-Methods#cryptoencodingbase64encode)
-* CryptDigest.hmacSha1
+* [CryptDigest.hmacSha1](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoDigest-Methods#cryptodigesthmacsha1)
 
 ### Example Data:
 
