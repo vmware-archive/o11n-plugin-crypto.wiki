@@ -75,7 +75,7 @@ for (var i=0;i<splitSignedCanonical.length; i++){
 ## Amazon S3 REST Authentication
 The signature for [Authentication Header](http://docs.aws.amazon.com/AmazonS3/latest/dev/RESTAuthentication.html#ConstructingTheAuthenticationHeader) can be built using plugin methods:
 * [CryptoEncoding.base64Encode](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoEncoding-Methods#cryptoencodingbase64encode)
-* [CryptDigest.hmacSha1](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoDigest-Methods#cryptodigesthmacsha1)
+* [CryptoDigest.hmacSha1](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoDigest-Methods#cryptodigesthmacsha1)
 
 ### Example Data:
 
