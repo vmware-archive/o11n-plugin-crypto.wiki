@@ -1,6 +1,6 @@
 ## CHEF Server API Authentication
 The [RSA Signed canonical headers](https://docs.chef.io/auth.html) used by the [CHEF Server API](https://docs.chef.io/api_chef_server.html) can be created using plugin methods:
-* CryptoEncoding.base64Encode
+* [CryptoEncoding.base64Encode](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoEncoding-Methods#cryptoencodingbase64encode)
 * CryptoDigest.sha1
 * CryptoRSA.createSignature
 
