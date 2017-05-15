@@ -13,7 +13,7 @@ Creates a RSA signature Base64 encoded.
 | dataB64 | String | Base64 encoded message to sign |
 
 ## CryptoRSA.decrypt
-Asymmetric RSA decryption.  Result is Base64 encoded to support binary data.  If you are expecting clear text from the decryption, use [CryptoEncoding.base64Decode](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoEncoding-Methods#cryptoencodingbase64encode) on the result.
+Asymmetric RSA decryption.  Result is Base64 encoded to support binary data.  If you are expecting clear text from the decryption, use [CryptoEncoding.base64Decode](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoEncoding-Methods#cryptoencodingbase64decode) on the result.
 #### Signature
 `String` `CryptoRSA.decrypt(String key, String encryptedB64)`
 #### Parameters
