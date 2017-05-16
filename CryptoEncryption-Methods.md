@@ -4,7 +4,7 @@ Methods to encrypt / decrypt data with different symmetric ciphers.  All ciphers
 ## CryptoEncryption.aesDecrypt
 AES Decryption.  Returns original data Base64 encoded.
 #### Signature
-`CryptoEncryption.aesDecrypt(String encryptedB64, String secretB64, String ivB64)`
+`String` `CryptoEncryption.aesDecrypt(String encryptedB64, String secretB64, String ivB64)`
 #### Parameters
 
 | Name | Type | Description |
@@ -16,7 +16,7 @@ AES Decryption.  Returns original data Base64 encoded.
 ## CryptoEncryption.aesEncrypt
 AES Encryption.  Returns encrypted data Base64 encoded.
 #### Signature
-`CryptoEncryption.aesEncrypt(String dataB64, String secretB64, String ivB64)`
+`String` `CryptoEncryption.aesEncrypt(String dataB64, String secretB64, String ivB64)`
 #### Parameters
 
 | Name | Type | Description |
@@ -33,7 +33,7 @@ Useful for creating initialization vectors or random keys.
 A new self-seeding, non-blocking, Java SecureRandom number generator is created per method call.
 
 #### Signature
-`CryptoEncryption.generateRandomBytes(Number numberOfBytes)`
+`String` `CryptoEncryption.generateRandomBytes(Number numberOfBytes)`
 #### Parameters
 
 | Name | Type | Description|
@@ -45,7 +45,7 @@ Returns 16 random bytes Base64 encoded suitable for an AES initialization vector
 
 A new self-seeding, non-blocking, Java SecureRandom number generator is created per method call.
 #### Signature
-`CryptoEncryption.generateRandomIv()`
+`String` `CryptoEncryption.generateRandomIv()`
 #### Parameters
 
 | Name | Type | Description|
@@ -55,7 +55,7 @@ A new self-seeding, non-blocking, Java SecureRandom number generator is created 
 ## CryptoEncryption.tripleDesDecrypt
 3DES (EDE) Decryption.  Returns original data Base64 encoded.
 #### Signature
-`CryptoEncryption.tripleDesDecrypt(String encryptedB64, String secretB64, String ivB64)`
+`String` `CryptoEncryption.tripleDesDecrypt(String encryptedB64, String secretB64, String ivB64)`
 #### Parameters
 
 | Name | Type | Description |
@@ -67,7 +67,7 @@ A new self-seeding, non-blocking, Java SecureRandom number generator is created 
 ## CryptoEncryption.tripleDesEncrypt
 3DES (EDE) Encryption.  Returns encrypted data Base64 encoded.
 #### Signature
-`CryptoEncryption.tripleDesEncrypt(String dataB64, String secretB64, String ivB64)`
+`String` `CryptoEncryption.tripleDesEncrypt(String dataB64, String secretB64, String ivB64)`
 #### Parameters
 
 | Name | Type | Description|
