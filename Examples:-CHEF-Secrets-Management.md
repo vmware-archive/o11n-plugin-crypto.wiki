@@ -38,8 +38,6 @@ for (var key in item) {
 }
 ```
 
-### Encrypting a Data Bag
-
 ## Chef Vault
 Chef Vault encrypts a random common secret per client.  It takes advantage of the RSA key pairs created for each Chef client.
 ### Getting the Chef Vault Secret for a Client
@@ -70,5 +68,3 @@ var secretB64 = CryptoRSA.decrypt(myPrivatePem, myEncryptedSecret);
 var hashedSecretB64 = CryptoDigest.sha256Base64(secretB64);
 ```
 Then you can [decrypt](https://github.com/vmware/o11n-plugin-crypto/wiki/Examples:-CHEF-Secrets-Management#decrypting-a-v1-encrypted-data-bag) the respective data bag using `hashedSecretB64` 
-
-### Adding a Node to a Chef Vault Item
