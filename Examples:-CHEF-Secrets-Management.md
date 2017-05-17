@@ -42,7 +42,10 @@ for (var key in item) {
 
 ## Chef Vault
 Chef Vault encrypts a random common secret per client.  It takes advantage of the RSA key pairs created for each Chef client.
-### Reading a Chef Vault Item
+### Getting the Chef Vault Secret for a Client
+The Chef Vault secret can be accessed using methods:
+* [CryptoRSA.decrypt](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoRSA-Methods#cryptorsadecrypt)
+* [CryptoDigest.sha256Base64](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoDigest-Methods#cryptodigestsha256base64)
 
 ```javascript
 var clientName = "chefUser"; //our client id
@@ -61,13 +64,11 @@ var itemJSON = chefHost.executeGet("/data/"+databagName+"/"+itemNameKeys);
 var item = JSON.parse(itemJSON);
 
 var myEncryptedSecret = item[clientName];
-//secretB64 is random 32 bytes that was generated when the vault was created or refreshed.
+//secretB64 is 32 random bytes that were generated when the vault was created or refreshed.
 //    no need to decode it from Base64
 var secretB64 = CryptoRSA.decrypt(myPrivatePem, myEncryptedSecret);
 var hashedSecretB64 = CryptoDigest.sha256Base64(secretB64);
 ```
 Then you can [decrypt](https://github.com/vmware/o11n-plugin-crypto/wiki/Examples:-CHEF-Secrets-Management#decrypting-a-v1-encrypted-data-bag) the respective data bag using `hashedSecretB64` 
-
-### Updating a Chef Vault Item
 
 ### Adding a Node to a Chef Vault Item
