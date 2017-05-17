@@ -66,7 +66,7 @@ var myEncryptedSecret = item[clientName];
 var secretB64 = CryptoRSA.decrypt(myPrivatePem, myEncryptedSecret);
 var hashedSecretB64 = CryptoDigest.sha256Base64(secretB64);
 ```
-Then you can [decrypt]() the respective data bag using "hashedSecretB64" 
+Then you can [decrypt](https://github.com/vmware/o11n-plugin-crypto/wiki/Examples:-CHEF-Secrets-Management#decrypting-a-v1-encrypted-data-bag) the respective data bag using "hashedSecretB64" 
 
 ### Updating a Chef Vault Item
 
