@@ -4,7 +4,7 @@ Methods to fetch or parse certificates
 ## CryptoCertificateManager.getHttpsCertificate
 Returns array of certificates representing the certificate chain presented by the https server.
 
-Typically the last certificate in the change is the certificate for the https server.
+Typically the last certificate in the chain is the certificate for the https server.
 #### Signature
 `CryptoCertificate[]` `CryptoCertificateManager.getHttpsCertificate(String urlString)`
 #### Parameters
