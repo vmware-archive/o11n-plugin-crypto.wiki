@@ -16,7 +16,7 @@ Typically the last certificate in the chain is the certificate for the https ser
 ## CryptoCertificateManager.parseCertificatePem
 Returns a CryptoCertificate object from a PEM encoded string
 
-This method attempts to repair the PEM string in case it is missing or unexpected new line characters.
+This method attempts to repair the PEM string in case it is missing or has unexpected new line characters.
 #### Signature
 `CryptoCertificate` `CryptoCertificateManager.parseCertificatePem(String pemCertString)`
 #### Parameters
