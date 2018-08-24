@@ -1,5 +1,5 @@
 # Certificate Manager
-Methods to fetch or parse certificates
+Methods to fetch or parse certificates.  No need to instantiate the CryptoCertificateManager.  Its static methods serve as a constructor for CryptoCertificate objects.
 
 ## CryptoCertificateManager.getHttpsCertificate
 Returns array of certificates representing the certificate chain presented by the https server.
