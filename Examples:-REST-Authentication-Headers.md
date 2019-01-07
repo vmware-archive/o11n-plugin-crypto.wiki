@@ -4,7 +4,7 @@ The [RSA Signed canonical headers](https://docs.chef.io/auth.html) used by the [
 * [CryptoDigest.sha1](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoDigest-Methods#cryptodigestsha1)
 * [CryptoRSA.createSignature](https://github.com/vmware/o11n-plugin-crypto/wiki/CryptoRSA-Methods#cryptorsacreatesignature)
 
-  **Note:** A much easier way to make Chef Server API request is to use the [Chef Plugin for vRO](https://solutionexchange.vmware.com/store/products/chef-plugin-for-vrealize-orchestrator).  This is shown as an example of the scenarios the Encryption Plugin can assist with.
+  **Note:** A much easier way to make Chef Server API request is to use the [Chef Plugin for vRO](https://marketplace.vmware.com/vsx/solutions/chef-plugin-for-vrealize-orchestrator).  This is shown as an example of the scenarios the Encryption Plugin can assist with.
 
 ### Example Data:
 ```javascript
