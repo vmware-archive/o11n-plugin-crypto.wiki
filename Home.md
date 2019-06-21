@@ -11,4 +11,4 @@ By providing Java based methods instead with a plugin, the CPU utilization is ex
 
 * View the project on [GitHub](https://github.com/vmware/o11n-plugin-crypto).
 * Interact on the #vro Slack channel on [VMware {code}](https://vmwarecode.slack.com)
-* If you run into a problem, feel free to open an [issue](https://github.com/vmware/o11n-plugin-crypto/issues)
+* If you run into a problem or see an opportunity for improvement, feel free to open an [issue](https://github.com/vmware/o11n-plugin-crypto/issues)
